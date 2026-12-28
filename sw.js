@@ -1,6 +1,6 @@
 /* Service worker: tampilan dibuka dari cache, data donasi SELALU dari server.
    Naikkan nomor VERSI setiap kali mengunggah file baru. */
-const VERSI = 'donasi-v6';
+const VERSI = 'donasi-v7';
 const KERANGKA = ['./', './index.html', './admin.html', './config.js', './manifest.webmanifest', './icons/icon-192.png'];
 
 self.addEventListener('install', e => {
